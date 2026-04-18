@@ -1,0 +1,134 @@
+/* RESET E IMPOSTAZIONI DI BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: #eaeaea;
+    font-family: 'Georgia', serif;
+}
+
+/* HEADER*/
+.sito-header {
+    background-color: #16213e;
+    padding: 2.5em 1em;
+    text-align: center;
+    border-bottom: 3px solid #e94560;
+    box-shadow: 0 4px 20px rgba(233, 69, 96, 0.3);
+}
+
+/* H1 HEADER*/
+.sito-header h1 {
+    font-size: 2rem;
+    color: #e94560;
+    text-transform: uppercase;
+}
+
+/* P HEADER */
+.sito-header p {
+    font-size: 0.9em;
+    color: #a0a0b0;
+    margin-top: 0.5em;
+    text-transform: uppercase;
+}
+
+#campo-ricerca {
+    width: 50%;
+    padding: 0.7em;
+    margin: 1em auto;
+    display: block;
+    border-radius: 25px;
+    border: 1px solid #e94560;
+    background-color: #1a1a2e;
+    color: #eaeaea;
+}
+
+
+/* SEZIONI DEL MENÙ */
+.menu-section {
+    background-color: #16213e;
+    padding: 1em;
+    text-align: center;
+}
+
+/* CARD DEI PIATTI */
+.menu-card {
+    background-color: #0f3460;
+    color: #eaeaea;
+    margin: 1em;
+    padding: 1em;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.menu-card:hover {
+    background-color: #0f3460;
+    transform: scale(1.01);
+    filter: drop-shadow(0 0 6px #e94560);
+}
+
+/* TITOLO H2 DELLA SEZIONE */
+.menu-section h2 {
+    color: #e94560;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 1.2rem;
+
+}
+
+/* NOME DEL PIATTO H3 */
+.menu-card h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.4em;
+    border-left: 3px solid #e94560;
+    padding-left: 0.6em;
+}
+
+/* DESCRIZIONE DEL PIATTO */
+.menu-card p {
+    color: #a0a0b0;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 0.8em;
+}
+
+/* PREZZO */
+.menu-card strong {
+    color: #e94560;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    background-color: rgba(233, 69, 96, 0.1);
+    padding: 0.2em 0.6em;
+    border-radius: 20px;
+}
+
+.btn-preferito {
+
+    border: 1px solid #e94560;
+    cursor: pointer;
+    filter: grayscale(1);
+    /* Grigio di base */
+    transition: 0.3s;
+}
+
+.btn-preferito.attivo {
+    filter: grayscale(0);
+    /* Colore pieno quando è attivo */
+    transform: scale(1.2);
+}
+
+/* FOOTER */
+footer {
+    background-color: #16213e;
+    color: #a0a0b0;
+    text-align: center;
+    padding: 2em 1em;
+    margin-top: 2em;
+    border-top: 1px solid rgba(233, 69, 96, 0.3);
+    font-size: 0.85rem;
+    line-height: 2;
+}
